@@ -1902,8 +1902,18 @@
       "caption": "Swim shorts rule I never break: plain navy, a few inches above the knee, nothing printed. Short enough to look sharp, long enough to walk into town after. Above the knee or below — where do you stand?\n\n#dolcevita #amalficoast #italianstyle #mensstyle #swimshorts",
       "tiktokTitle": "Swim shorts rule: above the knee. Agree?",
       "costUsd": 0,
-      "status": "sending",
-      "aiLabel": true
+      "status": "scheduled",
+      "aiLabel": true,
+      "scheduledFor": "2026-11-29T19:30:00+01:00",
+      "metricoolIds": {
+        "instagram": 446645767,
+        "tiktok": 446645801
+      },
+      "metricoolUuids": {
+        "instagram": "-377337488563879394",
+        "tiktok": "24616983863249705"
+      },
+      "mediaCommit": "c038241df5eca8b9bf86748e5964d8dbc909c6ef"
     }
   ],
   "test": {
