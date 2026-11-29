@@ -1831,6 +1831,39 @@
           "tiktok"
         ],
         "aiLabel": true
+      },
+      "stats": {
+        "h48": {
+          "measuredAt": "2026-11-29T18:55:00+01:00",
+          "note": "ca. 47 h nach Veröffentlichung",
+          "instagram": {
+            "url": "https://www.instagram.com/reel/DgQVAR7vuEb/",
+            "reach": 120,
+            "views": 142,
+            "avgWatchTimeS": 2.762,
+            "skipRatePct": 76.5,
+            "saves": 1,
+            "shares": 0,
+            "likes": 2,
+            "comments": 0,
+            "nonFollowerReach": null,
+            "profileVisits": null,
+            "newFollowers": null
+          },
+          "tiktok": {
+            "url": "https://www.tiktok.com/@lorenzovalenti.life/video/7712920793520278806",
+            "views": 1740,
+            "likes": 9,
+            "comments": 0,
+            "shares": 0,
+            "likesPerViewPct": 0.52,
+            "reach": null,
+            "avgWatchTimeS": null,
+            "saves": null,
+            "profileVisits": null,
+            "newFollowers": null
+          }
+        }
       }
     },
     {
