@@ -110,3 +110,13 @@ Nicht übernehmen: Marken-Logos (z. B. Hosenbund), Zunge rausstrecken.
   (80 Tsd, 19×), @beaucoupbeaumont „dress like a man, become unrecognizable.“ (49 Tsd, 6×).
 - Unbestätigt: direkte Bitte um Urteil zum Look („What do you think of this look? Be honest!“, @marko.global 1,3 Mio, 38×) – passt zu den Sprechvideos mit Frage.
 - Unbestätigt: Red-Carpet-Montage einer Fantasiefigur (@idontdorare 138 Tsd, 15×) – F6 weiterhin nur ohne Blitz/Paparazzi.
+
+## vidIQ-Outlier-Check 30.11.2026 (letzte 7 Tage, zwei Suchen)
+- **Bestätigt (5 Belege): Outfit-Wechsel im Takt an fester Stelle** – @kingdeewight „FOR ALL THE GUYS WHO LIKE THIS LOOK“ (189 Tsd, 16×),
+  @itstyoliver Outfits je Anlass mit Label-Text (176 Tsd, 13×), @i_amsahaj „S Tier Colors Combos“ Winter-Farbkombis (146 Tsd, 15×),
+  @kenan_duman (27 Tsd, 19×), @woodgentlemen Studio-Looks (748 Tsd, 639×). → stärkt F3 „one face, five looks“: Lorenzo an EINER Stelle
+  (Altbau-Flur, Arkade), 4–5 Looks der Serie Wardrobe, Schnitt auf den Beat, Label-Text je Look („Aperitivo“, „Sunday“, …), Loop. Günstig (nur Bilder + ffmpeg).
+- **Bestätigt (2 Belege): langer Mantel / Stadt-Walk mit provokantem Text** – @haval.sd „men saw this and decided to wear a tracksuit.“
+  (162 Tsd, 5×), @mauro.littera „ITALIAN STYLE COFFEE“ ruhiges Café-Bild mit Latin-Song (114 Tsd, 9×). → stärkt F5 (Satz über ruhigem Bild/Walk).
+- Unbestätigt: oberkörperfreier Ästhetik-Montage-Clip in italienischer Stadt (@cesaremazza Venedig, 687 Tsd, 22×) – passt zum Körper-Arm (Fenster → Gasse → Kanal).
+- Unbestätigt: KI-Montage einer Figur in vielen Szenen (@dilfmedia, 62 Tsd, 15×) – entspricht F4.
