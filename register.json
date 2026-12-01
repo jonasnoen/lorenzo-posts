@@ -2025,8 +2025,18 @@
       "caption": "One thin gold chain, sitting right on the collarbone. That's all the jewellery a man needs. Chain or no chain — what's your rule?\n\n#mensstyle #italianstyle #goldchain #menswear #dolcevita",
       "tiktokTitle": "One thin chain. That's the rule. Chain or no chain?",
       "costUsd": 0,
-      "status": "sending",
-      "aiLabel": true
+      "status": "scheduled",
+      "aiLabel": true,
+      "scheduledFor": "2026-12-01T19:30:00+01:00",
+      "metricoolIds": {
+        "instagram": 449812381,
+        "tiktok": 449812403
+      },
+      "metricoolUuids": {
+        "instagram": "-5675231305590814130",
+        "tiktok": "-956223714519136305"
+      },
+      "mediaCommit": "1ef77c0341edff84ec56a0eae47e7a2d104957ce"
     }
   ],
   "test": {
@@ -2292,11 +2302,12 @@
       "scene": "Studio, lehnt an weißer Wand, oberkörperfrei, Arme verschränkt, dünne Goldkette, navy Bundfaltenhose, harter Schatten (Extra-Bild R010)",
       "series": "Lorenzo's Wardrobe",
       "sceneTag": "studio-weisse-wand",
-      "status": "stock",
+      "status": "used",
       "generationId": "CQgUiShwJXgMXopPxVWO",
       "model": "gemini-3-pro-image",
       "reference": "Collage i1–i4 (2p8CXjuDNs0iqzFTELoC)",
-      "costUsd": 0
+      "costUsd": 0,
+      "usedIn": "V011"
     },
     {
       "id": "S037",
