@@ -2008,6 +2008,25 @@
         ],
         "aiLabel": true
       }
+    },
+    {
+      "id": "V011",
+      "date": "2026-12-01",
+      "type": "photo",
+      "arm": "vorrat",
+      "series": "Lorenzo's Wardrobe",
+      "scene": "Studio, lehnt an weißer Wand, oberkörperfrei, Arme verschränkt, dünne Goldkette, navy Bundfaltenhose, harter Schatten",
+      "sceneTag": "studio-weisse-wand",
+      "idea": "Schmuck-Regel: eine dünne Goldkette, eng am Schlüsselbein, sonst nichts – dazu hoch sitzende navy Bundfaltenhose",
+      "stockId": "S036",
+      "file": "posts/V011/post.jpg",
+      "tiktokFile": "posts/V011/tiktok.mp4",
+      "music": "assets/music/songs/karol-g-shakira-tqg.m4a",
+      "caption": "One thin gold chain, sitting right on the collarbone. That's all the jewellery a man needs. Chain or no chain — what's your rule?\n\n#mensstyle #italianstyle #goldchain #menswear #dolcevita",
+      "tiktokTitle": "One thin chain. That's the rule. Chain or no chain?",
+      "costUsd": 0,
+      "status": "sending",
+      "aiLabel": true
     }
   ],
   "test": {
