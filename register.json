@@ -1621,6 +1621,36 @@
             "profileVisits": null,
             "newFollowers": null
           }
+        },
+        "d7": {
+          "measuredAt": "2026-12-01T18:55:00+01:00",
+          "note": "7 Tage nach Veröffentlichung; Instagram meldet weiter 0",
+          "instagram": {
+            "url": "https://www.instagram.com/p/DgIm0mEFYQ4/",
+            "reach": 0,
+            "views": 0,
+            "saves": 0,
+            "shares": 0,
+            "likes": 0,
+            "comments": 0,
+            "newFollowers": 0,
+            "profileVisits": null,
+            "avgWatchTimeS": null,
+            "nonFollowerReach": null
+          },
+          "tiktok": {
+            "url": "https://www.tiktok.com/@lorenzovalenti.life/video/7711807555151973654",
+            "views": 1236,
+            "likes": 20,
+            "comments": 0,
+            "shares": 0,
+            "likesPerViewPct": 1.62,
+            "reach": null,
+            "avgWatchTimeS": null,
+            "saves": null,
+            "profileVisits": null,
+            "newFollowers": null
+          }
         }
       }
     },
@@ -1917,7 +1947,39 @@
         "instagram": "-3104312676356112110",
         "tiktok": "-4814577594363852960"
       },
-      "mediaCommit": "1dfb4a96166b9cc532ef60aee5097b8860c46d77"
+      "mediaCommit": "1dfb4a96166b9cc532ef60aee5097b8860c46d77",
+      "stats": {
+        "h48": {
+          "measuredAt": "2026-12-01T18:55:00+01:00",
+          "note": "verspätet, ca. 71 h nach Veröffentlichung (30.11. nicht gemessen); IG-Karussell meldet 0",
+          "instagram": {
+            "url": "https://www.instagram.com/p/DgS578fCqaR/",
+            "reach": 0,
+            "views": 0,
+            "saves": 0,
+            "shares": 0,
+            "likes": 0,
+            "comments": 0,
+            "newFollowers": 0,
+            "profileVisits": null,
+            "avgWatchTimeS": null,
+            "nonFollowerReach": null
+          },
+          "tiktok": {
+            "url": "https://www.tiktok.com/@lorenzovalenti.life/video/7713291873980321046",
+            "views": 1631,
+            "likes": 4,
+            "comments": 0,
+            "shares": 0,
+            "likesPerViewPct": 0.25,
+            "reach": null,
+            "avgWatchTimeS": null,
+            "saves": null,
+            "profileVisits": null,
+            "newFollowers": null
+          }
+        }
+      }
     },
     {
       "id": "V010",
@@ -1946,7 +2008,39 @@
         "instagram": "-377337488563879394",
         "tiktok": "24616983863249705"
       },
-      "mediaCommit": "c038241df5eca8b9bf86748e5964d8dbc909c6ef"
+      "mediaCommit": "c038241df5eca8b9bf86748e5964d8dbc909c6ef",
+      "stats": {
+        "h48": {
+          "measuredAt": "2026-12-01T18:55:00+01:00",
+          "note": "ca. 47 h nach Veröffentlichung; Instagram meldet 0 (wie V003–V009)",
+          "instagram": {
+            "url": "https://www.instagram.com/p/DgVetKRiI1C/",
+            "reach": 0,
+            "views": 0,
+            "saves": 0,
+            "shares": 0,
+            "likes": 0,
+            "comments": 0,
+            "newFollowers": 0,
+            "profileVisits": null,
+            "avgWatchTimeS": null,
+            "nonFollowerReach": null
+          },
+          "tiktok": {
+            "url": "https://www.tiktok.com/@lorenzovalenti.life/video/7713662949407083798",
+            "views": 1682,
+            "likes": 19,
+            "comments": 2,
+            "shares": 1,
+            "likesPerViewPct": 1.13,
+            "reach": null,
+            "avgWatchTimeS": null,
+            "saves": null,
+            "profileVisits": null,
+            "newFollowers": null
+          }
+        }
+      }
     },
     {
       "id": "R012",
