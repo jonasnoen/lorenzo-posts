@@ -1742,6 +1742,37 @@
             "profileVisits": null,
             "newFollowers": null
           }
+        },
+        "d7": {
+          "measuredAt": "2026-12-02T18:58:00+01:00",
+          "note": "7 Tage nach Veröffentlichung",
+          "instagram": {
+            "url": "https://www.instagram.com/reel/DgLLa1uhB7S/",
+            "reach": 15,
+            "views": 16,
+            "avgWatchTimeS": 2.048,
+            "skipRatePct": 80.0,
+            "saves": 0,
+            "shares": 0,
+            "likes": 0,
+            "comments": 0,
+            "nonFollowerReach": null,
+            "profileVisits": null,
+            "newFollowers": null
+          },
+          "tiktok": {
+            "url": "https://www.tiktok.com/@lorenzovalenti.life/video/7712178497036242198",
+            "views": 1568,
+            "likes": 12,
+            "comments": 0,
+            "shares": 1,
+            "likesPerViewPct": 0.77,
+            "reach": null,
+            "avgWatchTimeS": null,
+            "saves": null,
+            "profileVisits": null,
+            "newFollowers": null
+          }
         }
       }
     },
@@ -2101,6 +2132,39 @@
           "tiktok"
         ],
         "aiLabel": true
+      },
+      "stats": {
+        "h48": {
+          "measuredAt": "2026-12-02T18:58:00+01:00",
+          "note": "ca. 47 h nach Veröffentlichung",
+          "instagram": {
+            "url": "https://www.instagram.com/reel/DgYDhMQR-DV/",
+            "reach": 15,
+            "views": 20,
+            "avgWatchTimeS": 3.349,
+            "skipRatePct": 87.5,
+            "saves": 0,
+            "shares": 0,
+            "likes": 0,
+            "comments": 0,
+            "nonFollowerReach": null,
+            "profileVisits": null,
+            "newFollowers": null
+          },
+          "tiktok": {
+            "url": "https://www.tiktok.com/@lorenzovalenti.life/video/7714034109793750294",
+            "views": 1715,
+            "likes": 7,
+            "comments": 0,
+            "shares": 0,
+            "likesPerViewPct": 0.41,
+            "reach": null,
+            "avgWatchTimeS": null,
+            "saves": null,
+            "profileVisits": null,
+            "newFollowers": null
+          }
+        }
       }
     },
     {
@@ -2131,6 +2195,50 @@
         "tiktok": "-956223714519136305"
       },
       "mediaCommit": "1ef77c0341edff84ec56a0eae47e7a2d104957ce"
+    },
+    {
+      "id": "R013",
+      "date": "2026-12-02",
+      "type": "reel",
+      "format": "Glamour-Episode: von Frauen bewundert (F1/F2 Walk-in)",
+      "arm": "mode",
+      "series": "Lorenzo's Wardrobe",
+      "scene": "Elegante Einkaufsstraße in Mailand an einem Dezember-Spätnachmittag, langer Kamelhaar-Mantel offen über cremefarbenem Hemd (obere drei Knöpfe offen), dunkelbraune Bundfaltenhose, braune Wildleder-Loafer; läuft auf die Kamera zu, Hand im Haar; zwei erfundene Frauen Mitte 20 drehen sich um, lächeln, flüstern",
+      "sceneTag": "milano-einkaufsstrasse-camel",
+      "idea": "Camel-Mantel offen über cremefarbenem Hemd + Braun statt Schwarz im Winter; Glamour-Episode mit Reaktion im Hintergrund, Hook „Watch the two behind me“",
+      "file": "posts/R013/reel.mp4",
+      "startImage": "posts/R013/start.jpg",
+      "hook": [
+        "Camel coat in Milan.",
+        "Watch the two behind me."
+      ],
+      "music": "assets/music/songs/bad-bunny-chencho-corleone-me-porto-bonito.m4a",
+      "caption": "Camel coat, cream shirt, brown trousers. No black at all, and Milan still turned around. Would you wear brown head to toe in winter?\n\n#mensstyle #italianstyle #camelcoat #milanstyle #dolcevita",
+      "tiktokTitle": "Camel coat in Milan. Watch the two behind me 👀",
+      "elevenlabsFlow": "PhDE8w0Fz0PqYrO08mW5",
+      "nodeIds": {
+        "startImage": "O9q2VoKF09nsT2wqDLAw",
+        "startPicked": "LwvrynQoCL5DsT7v2lNo",
+        "extraImage": "ZPDjeWOpZcItVues8X5h",
+        "kling": "fBFjRbUpGtKOwhqN4fLq"
+      },
+      "generationIds": {
+        "start": "Y8ecI2xZtaaDjBA2WbQC",
+        "restStart": "0vWlDp7RzakNTPMjCoh8",
+        "extra": "FJQ90okfHDgQgNPqPKGV",
+        "kling": "ySmMN4V8AXGZPWzE8gfd"
+      },
+      "model": "gemini-3-pro-image + kling-3-pro 5 s",
+      "reference": "Collage i1–i4 (2p8CXjuDNs0iqzFTELoC)",
+      "costUsd": 1.47,
+      "costNote": "3 Bilder Nano Banana Pro 2K à 0,303 (2× Start 9:16, 1× Extra 4:5) + Kling 5 s 0,564",
+      "stockAdded": [
+        "S041",
+        "S042"
+      ],
+      "status": "sending",
+      "aiLabel": true,
+      "stats": null
     }
   ],
   "test": {
@@ -2454,6 +2562,26 @@
       "model": "gemini-3-pro-image",
       "reference": "Collage i1–i4 (2p8CXjuDNs0iqzFTELoC)",
       "costUsd": 0
+    },
+    {
+      "id": "S041",
+      "file": "posts/stock/S041.jpg",
+      "scene": "Mailänder Einkaufsstraße im Dezember, Kamelhaar-Mantel offen über cremefarbenem Hemd, braune Bundfaltenhose, Hand im Haar; zwei Frauen Mitte 20 links drehen sich um und flüstern (Restvariante R013)",
+      "series": "Lorenzo's Wardrobe",
+      "sceneTag": "milano-einkaufsstrasse-camel",
+      "status": "stock",
+      "generationId": "0vWlDp7RzakNTPMjCoh8",
+      "createdAt": "2026-12-02"
+    },
+    {
+      "id": "S042",
+      "file": "posts/stock/S042.jpg",
+      "scene": "Mailänder Einkaufsstraße im Dezember, lehnt an Steinsäule neben beleuchtetem Schaufenster, Kamelhaar-Mantel offen über cremefarbenem Hemd, braune Hose, Wildleder-Loafer, Hand im Haar (Extra-Bild R013)",
+      "series": "Lorenzo's Wardrobe",
+      "sceneTag": "milano-einkaufsstrasse-camel",
+      "status": "stock",
+      "generationId": "FJQ90okfHDgQgNPqPKGV",
+      "createdAt": "2026-12-02"
     }
   ],
   "stockArchive": {
