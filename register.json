@@ -2236,9 +2236,20 @@
         "S041",
         "S042"
       ],
-      "status": "sending",
+      "status": "scheduled",
       "aiLabel": true,
-      "stats": null
+      "stats": null,
+      "scheduledAt": "2026-12-02T19:30:00+01:00",
+      "metricool": {
+        "postId": 451389629,
+        "uuid": "-4819090589295555669",
+        "mediaCommit": "f630986049a806d724fa30cfa0266e374bdfa6a6",
+        "networks": [
+          "instagram REEL",
+          "tiktok"
+        ],
+        "aiLabel": true
+      }
     }
   ],
   "test": {
