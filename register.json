@@ -2329,8 +2329,18 @@
       "caption": "Milan is all coats this week. Down south, one more swim and a warm rock to dry off on. December in the city or on the coast — where are you?\n\n#amalfi #dolcevita #italianlifestyle #mensstyle #virtualmodel",
       "tiktokTitle": "Milan in coats, Amalfi in swim shorts. Where are you this December?",
       "costUsd": 0,
-      "status": "sending",
-      "aiLabel": true
+      "status": "scheduled",
+      "aiLabel": true,
+      "scheduledFor": "2026-12-03T19:30:00+01:00",
+      "metricoolIds": {
+        "instagram": 452960532,
+        "tiktok": 452960571
+      },
+      "metricoolUuids": {
+        "instagram": "-3473117819043362753",
+        "tiktok": "8899031069163932761"
+      },
+      "mediaCommit": "315ef3d6f9e07105746b22eb54cc05c123b359f3"
     }
   ],
   "test": {
