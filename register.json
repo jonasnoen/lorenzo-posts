@@ -1831,6 +1831,36 @@
             "profileVisits": null,
             "newFollowers": null
           }
+        },
+        "d7": {
+          "measuredAt": "2026-12-03T18:55:00+01:00",
+          "note": "7 Tage nach Veröffentlichung; Instagram meldet weiter 0",
+          "instagram": {
+            "url": "https://www.instagram.com/p/DgNwXoOFUEE/",
+            "reach": 0,
+            "views": 0,
+            "saves": 0,
+            "shares": 0,
+            "likes": 0,
+            "comments": 0,
+            "newFollowers": 0,
+            "profileVisits": null,
+            "avgWatchTimeS": null,
+            "nonFollowerReach": null
+          },
+          "tiktok": {
+            "url": "https://www.tiktok.com/@lorenzovalenti.life/video/7712549916316421398",
+            "views": 1587,
+            "likes": 27,
+            "comments": 0,
+            "shares": 0,
+            "likesPerViewPct": 1.7,
+            "reach": null,
+            "avgWatchTimeS": null,
+            "saves": null,
+            "profileVisits": null,
+            "newFollowers": null
+          }
         }
       }
     },
@@ -2194,7 +2224,39 @@
         "instagram": "-5675231305590814130",
         "tiktok": "-956223714519136305"
       },
-      "mediaCommit": "1ef77c0341edff84ec56a0eae47e7a2d104957ce"
+      "mediaCommit": "1ef77c0341edff84ec56a0eae47e7a2d104957ce",
+      "stats": {
+        "h48": {
+          "measuredAt": "2026-12-03T18:55:00+01:00",
+          "note": "ca. 47 h nach Veröffentlichung; Instagram meldet 0 (wie V003–V010)",
+          "instagram": {
+            "url": "https://www.instagram.com/p/DgaoUBeFcdt/",
+            "reach": 0,
+            "views": 0,
+            "saves": 0,
+            "shares": 0,
+            "likes": 0,
+            "comments": 0,
+            "newFollowers": 0,
+            "profileVisits": null,
+            "avgWatchTimeS": null,
+            "nonFollowerReach": null
+          },
+          "tiktok": {
+            "url": "https://www.tiktok.com/@lorenzovalenti.life/video/7714405171404541206",
+            "views": 1733,
+            "likes": 22,
+            "comments": 0,
+            "shares": 0,
+            "likesPerViewPct": 1.27,
+            "reach": null,
+            "avgWatchTimeS": null,
+            "saves": null,
+            "profileVisits": null,
+            "newFollowers": null
+          }
+        }
+      }
     },
     {
       "id": "R013",
@@ -2250,6 +2312,25 @@
         ],
         "aiLabel": true
       }
+    },
+    {
+      "id": "V012",
+      "date": "2026-12-03",
+      "type": "photo",
+      "arm": "vorrat",
+      "series": "Milano to Amalfi",
+      "scene": "Sitzt oberkörperfrei auf Felsen an der Amalfiküste nach dem Schwimmen, Hand im Haar, navy Badeshorts, türkises Wasser, Küstenort im Hintergrund (L1 Felsen nach dem Schwimmen)",
+      "sceneTag": "felsen-nach-schwimmen",
+      "idea": "Milano to Amalfi im Dezember: gestern Kamelmantel in Mailand, heute nach dem Schwimmen auf einem warmen Felsen – direkte Frage: Mantel-Stadt oder Meer-Felsen?",
+      "stockId": "S031",
+      "file": "posts/V012/post.jpg",
+      "tiktokFile": "posts/V012/tiktok.mp4",
+      "music": "assets/music/songs/justin-bieber-peaches-ft-daniel-caesar-giveon.m4a",
+      "caption": "Milan is all coats this week. Down south, one more swim and a warm rock to dry off on. December in the city or on the coast — where are you?\n\n#amalfi #dolcevita #italianlifestyle #mensstyle #virtualmodel",
+      "tiktokTitle": "Milan in coats, Amalfi in swim shorts. Where are you this December?",
+      "costUsd": 0,
+      "status": "sending",
+      "aiLabel": true
     }
   ],
   "test": {
@@ -2457,12 +2538,13 @@
       "scene": "Sitzt oberkörperfrei auf Felsen an der Amalfiküste nach dem Schwimmen, Hand im Haar, navy Badeshorts (Collage-Test)",
       "sceneTag": "felsen-nach-schwimmen",
       "serie": "Milano to Amalfi",
-      "status": "stock",
+      "status": "used",
       "generationId": "JMt49SOrWLVikn3lNLCr",
       "elevenlabsFlow": "PhDE8w0Fz0PqYrO08mW5",
       "model": "gemini-3-pro-image",
       "reference": "Collage i1–i4",
-      "costUsd": 0.3
+      "costUsd": 0.3,
+      "usedIn": "V012"
     },
     {
       "id": "S032",
